@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,700;1,100;1,200&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+    (function(){
+    emailjs.init("wLxoBiUZYLXdQHPUw"); // Replace with your actual Public Key
+    })();
+    </script>
+
+
+    <title>Jasmeet Portfolio</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left"><a href="index.html">Jasmeet Portfolio</a></div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact me</a></li>
+                </ul>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <section id='home' class="firstSection fade-in-up">
+            <div class="leftSection1 fade-in-left">
+                Hello, It's me 
+                <div><span class="purple">Jasmeet Singh</span> </div>
+                <div> and I am a <span id="element"></span></div>
+                <div class="lorem">I’m someone who’s always eager to dive into new projects with enthusiasm and an open mind. Friends describe me as curious, reliable, and a problem-solver at heart. I believe in working hard but also making time for creativity, relaxation, and fun.</div>
+                <div class="icon">
+                    <a href='https://github.com/SinghinIndia?tab=repositories'><button class="iconInsta"><img class="instaImage
+                        "src="images/icon3bg.png"></button></a>
+
+                        <a href='https://www.instagram.com/jasi_0_0_1/'><button class="iconInsta"><img class="instaImage
+                        "src="images/insta.jpeg"></button></a>
+
+                        <a href='https://www.linkedin.com/in/jasmeet-singh-in-canada/'><button class="iconInsta" > <img class="instaImage
+                        " src="images/linkedin.jpeg"></button></a>
+                    
+                </div>
+                <button class="resume">Download CV</button>
+            </div>
+
+            <div class="rightSection1 fade-in-right"><img class='profile1' src="images/3-bg.png"> </div>
+        </section>
+        
+
+        <section  class="secondSection fade-in-down ">
+            <div class="leftSection2 fade-in-left" id="about"><img class='profile2' src="images/about.png"></div>
+
+            <div class="rightSection2 fade-in-right"><h1 class="heading1">About <span class="fcolor">Me</span></h1>
+
+            <h2 class="heading2">Frontend Developer</h2>
+
+        <p class="shortText">Hello! I’m Jasmeet Singh, a passionate frontend developer who loves creating modern, user-friendly, and visually appealing web applications. My interest in technology began early, and over the years, it has grown into a strong passion for designing intuitive digital experiences.</p>
+
+        <p class="fullText">I am currently pursuing my Bachelor of Technology (B.Tech) at Dayananda Sagar University, where I am developing deeper knowledge in computer science and software engineering. Before this, I completed a Computer Programming diploma from Sheridan College, Canada, which gave me strong fundamentals in coding, algorithms, and real-world application development.
+
+        With skills in HTML, CSS, JavaScript, and UI design, I aim to blend creativity with clean code. I enjoy learning new technologies, solving challenges, and continuously improving as a developer.
+        </p>
+        <button id="readMoreBtn">Read More</button>
+    </div>
+            
+        </section>
+
+        
+        <section id="skills" class="thirdSection ">
+            <h1 class ="heading1 fade-in-down"> My <span class="fcolor">Skills</span></h1>
+            <section class="container3 fade-in-up">
+                <div class="container">
+                    <img class="skillIcon1" src="images/icon1bg.png">
+                    <h2 class="listHeading2">Coding Languages</h2>
+                    <div class="skillsList">
+                    <ul>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>JavaScript</li>
+                        <li>C</li>
+                        <li>C++</li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="container" >
+                    <img class="skillIcon2" src="images/icon2bg.png">
+                    <h2 class="listHeading2">Web Development</h2>
+                    <div class="skillsList">
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                        <li>MongoDB</li>
+
+                    </ul>
+                    </div>
+                </div>
+                <div class="container">
+                    <img class="skillIcon3" src="images/icon3bg.png">
+                   <h2 class="listHeading2">Tools & Platforms</h2>
+                   <div class="skillsList">
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>Vs Code</li>
+                        <li>SQL</li>
+                        <li>CLion</li>
+                        <li>Linux</li>
+                    
+                    </ul>
+                    </div>
+                </div>
+
+            </section>
+        </section>
+
+        <section  class="fourthSection">
+            <div id="projects" class="fourthSectionHeading fade-in-down"><h1 class =heading1> Latest <span class="fcolor">Projects</span></h1></div>
+            <section class="container4">
+                
+                
+
+                <div class="projectContainer fade-in-left">
+                    <img class="projectImage" src="images/project1.jpeg">
+                     <div class="projectOverlay">
+                        <h3>Portfolio Website</h3>
+                        <p>Showcasing my creative projects, skills, and innovations through an interactive, modern portfolio website.
+                        </p>
+                        <a href="https://github.com/SinghinIndia/FUTURE_FS_01.git"><button class="projectBtn" ><img class="btnImage"src="images/btn1.png"></button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="projectContainer fade-in-up" id="projectContainer2">
+                    <img class="projectImage" src="images/project2.jpeg">
+                     <div class="projectOverlay">
+                        <h3>Desi Adda</h3>
+                        <p>Created an interactive game with score tracking, random computer choices, and responsive design.
+                        </p>
+                        <a href="https://github.com/SinghinIndia/desiAdda.git"><button class="projectBtn"><img class="btnImage"src="images/btn1.png"></button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="projectContainer fade-in-right">
+                    <img class="projectImage" src="images/project3.jpeg">
+                     <div class="projectOverlay">
+                        <h3>RocPapSci</h3>
+                        <p>Built an interactive recipe website with dynamic popups, videos, and smooth responsive design.
+                        </p>
+                        <a href="https://github.com/SinghinIndia/rpcGame.git"><button class="projectBtn"><img class="btnImage"src="images/btn1.png"></button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="projectContainer fade-in-left">
+                    <img class="projectImage" src="images/project4.jpeg">
+                     <div class="projectOverlay">
+                        <h3>Task Tracker</h3>
+                        <p>Created a task manager with add, edit, delete, and completion marking features.
+                        </p>
+                        <a href="https://github.com/SinghinIndia/toDoList.git"><button class="projectBtn"><img class="btnImage"src="images/btn1.png"></button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="projectContainer fade-in-up">
+                    <img class="projectImage" src="images/project5.jpeg">
+                     <div class="projectOverlay">
+                        <h3>Smart Calculator</h3>
+                        <p>Built a responsive calculator app with basic and advanced operations, clear interface, and real-time calculations.
+                        </p>
+                        <a href="https://github.com/SinghinIndia/calculator.git"><button class="projectBtn"><img class="btnImage"src="images/btn1.png"></button>
+                        </a>
+                    </div>
+                </div>
+      
+            </section>
+
+
+        </section>
+
+    <section id="contact"class="fifthSection">
+        <form>
+            <h1 class ="heading1 fade-in-down"> Contact <span class="fcolor">Me!</span></h1>
+        <div class="formGroup fade-in-up">
+
+            <div class="feildsLeft">
+                <label for="name"></label>
+                <input type="text" id="name" name="name" required
+                placeholder="Full Name">
+
+            </div>
+                <div class="feildsRight">
+                <label for="email"></label>
+                <input type="email" id="email" name="email" required
+                placeholder="Email Address">
+                
+            </div>
+                <div class="feildsLeft">
+                <label for="mobile"></label>
+                <input type="tel" id="mobile" name="mobile" required
+                placeholder="Mobile Number"> 
+                
+            </div>
+                <div class="feildsRight">
+                <label for="subject"></label>
+                <input type="text" id="subject" name="subject"
+                placeholder="Email Subject"> 
+                
+            </div>
+                <div class="feildsMessage">
+                    <label for="message"></label>
+                <textarea id="message" name="message" rows="4" required placeholder="Your Message"></textarea>
+            </div>
+                     
+                    
+        </div>
+                <button type="submit" class="submitBtn fade-in-up">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
