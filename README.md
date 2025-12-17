@@ -38,10 +38,6 @@ A modern, responsive personal portfolio website showcasing my skills, projects, 
 ├── images/
 │ └── images and icons
 └── README.md
-
-yaml
-Copy code
-
 ---
 
 ## Sections
